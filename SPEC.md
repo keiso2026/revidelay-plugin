@@ -1,8 +1,9 @@
 # ReviDelay - Specification v0.1 (draft)
 
 Status: APPROVED 2026-12-13 (all 8 decision points as recommended).
-v1.0.0 source implemented and verified locally on Linux; GitHub
-upload and the Mac build wait for the user's separate instruction.
+v1.0.0 implemented, verified locally on Linux, and Mac build
+succeeded on GitHub Actions 2026-12-13 (keiso2026/revidelay-plugin);
+DAW check pending.
 Date: 2026-12-13
 
 ## 1. Basic Information

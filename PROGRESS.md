@@ -2,9 +2,11 @@
 
 ## Status
 - v1.0.0 source implemented, verified locally on Linux (see below).
-- **Not built for Mac yet.** GitHub upload (planned repository:
-  keiso2026/revidelay-plugin) and the Mac build wait for the user's
-  separate instruction. DAW check pending after that.
+- **Mac build succeeded 2026-12-13** (GitHub keiso2026/revidelay-plugin,
+  Actions Run #1, 5m 37s, artifact ReviDelay-macOS 12.5 MB containing
+  ReviDelay.vst3 and ReviDelay.component, verified by downloading and
+  listing the artifact; vtool minos Intel 10.13 / Apple Silicon 11.0
+  for VST3, AU and Standalone). DAW check pending.
 - Identifiers: name ReviDelay, plugin code RVDL, manufacturer code
   Keis, vendor keiso, bundle ID com.keiso.ReviDelay, version 1.0.0,
   minimum macOS Intel 10.13 / Apple Silicon 11 (deployment target
@@ -75,10 +77,11 @@
 - This is a code check only; it does not prove the macOS build.
 
 ## Pending
-- [ ] GitHub upload + Mac build (user instruction required;
-      browser route is the default for this user)
-- [ ] vtool minos verification (Intel / Apple Silicon separately;
-      empty/unparseable counts as unverified)
-- [ ] Artifact contains VST3 and AU
+- [x] GitHub upload + Mac build (2026-12-13, browser route,
+      Run #1 succeeded in 5m 37s; the job page display lagged and
+      made it look stalled in Configure, but it had completed)
+- [x] vtool minos verification (Intel 10.13 / Apple Silicon 11.0,
+      all formats)
+- [x] Artifact contains VST3 and AU (downloaded and listed)
 - [ ] User DAW check (send/aux use, presets, Duck/Mod feel,
       preset re-selection)

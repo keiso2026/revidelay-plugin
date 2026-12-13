@@ -15,7 +15,7 @@ Formats: VST3 / AU / Standalone (JUCE 8.0.10).
 Minimum macOS: Intel 10.13 or later / Apple Silicon 11 or later
 (deployment target 10.13, verified with vtool after a Mac build).
 
-Status: v1.0.0 source implemented and verified locally on Linux (DSP + editor sequence tests, UI capture). GitHub upload and the Mac build wait for the user's instruction; DAW check pending. See SPEC.md and PROGRESS.md.
+Status: v1.0.0 Mac build succeeded on GitHub Actions (2026-12-13); DAW check pending. See SPEC.md and PROGRESS.md.
 
 ## 手順
 
